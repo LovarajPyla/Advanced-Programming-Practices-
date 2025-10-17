@@ -1,2 +1,2 @@
-# Advanced-Programming-Practices-
+# Advanced-Programming-Practices
 In this we can learn advanced algorithms and data structures
